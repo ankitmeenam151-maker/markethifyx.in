@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Founder | Markethifyx</title>
+    <meta name="description" content="Meet Ankit Meena, the founder of Markethifyx, and discover the vision behind our digital marketing agency.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        /* Specific Founder Page Styles */
+        .founder-hero {
+            padding-top: 10rem;
+            padding-bottom: 6rem;
+            min-height: auto;
+            align-items: center;
+        }
+        .founder-hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .founder-image-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+            height: auto;
+            max-width: 450px;
+            margin-left: auto;
+        }
+        .founder-image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .founder-image-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(2, 6, 23, 0.9), transparent 25%);
+            pointer-events: none;
+        }
+        .founder-text h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+        .founder-text h2 {
+            font-size: 1.25rem;
+            color: var(--accent-cyan);
+            font-family: var(--font-body);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .founder-content-section {
+            padding: 6rem 0;
+            background: rgba(255,255,255,0.01);
+            border-top: 1px solid var(--border-light);
+        }
+        .founder-story {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .story-text {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        .story-text strong {
+            color: white;
+            font-weight: 600;
+        }
+        
+        .vision-box {
+            background: rgba(59, 130, 246, 0.05);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            padding: 3rem;
+            border-radius: 16px;
+            text-align: center;
+            margin-top: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .vision-box::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+        }
+        .vision-box h3 {
+            font-size: 2rem;
+            color: white;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.4;
+            letter-spacing: -0.5px;
+        }
+        .vision-icon {
+            color: var(--accent-cyan);
+            width: 40px;
+            height: 40px;
+            margin-bottom: 1.5rem;
+        }
+        
+        .cta-section {
+            padding: 8rem 0;
+            text-align: center;
+            border-top: 1px solid var(--border-light);
+            background: linear-gradient(to bottom, transparent, rgba(6, 182, 212, 0.03));
+        }
+        .cta-section h2 {
+            font-size: 3.5rem;
+            margin-bottom: 2.5rem;
+        }
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+        
+        @media (max-width: 992px) {
+            .founder-hero-grid { grid-template-columns: 1fr; }
+            .founder-image-wrapper { margin: 0 auto; max-width: 400px; }
+            .founder-text { text-align: center; }
+            .founder-text h1 { font-size: 3rem; }
+        }
+        @media (max-width: 768px) {
+            .cta-buttons { flex-direction: column; padding: 0 2rem; }
+            .cta-section h2 { font-size: 2.5rem; }
+            .vision-box { padding: 2rem; }
+            .vision-box h3 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Lighting -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><defs><linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#06b6d4" /><stop offset="100%" stop-color="#3b82f6" /></linearGradient></defs><path d="M12 2L2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                Markethifyx<span class="logo-dot">.</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#work">Why Us</a>
+                <a href="index.html#about">Reviews</a>
+                <a href="index.html#contact" class="btn-primary-sm">Get Proposal</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="founder-hero">
+            <div class="container founder-hero-grid">
+                <div class="founder-text fade-in">
+                    <h2>The vision behind Markethifyx</h2>
+                    <h1 class="gradient-text">Meet the Founder.</h1>
+                    <p class="hero-subtitle">Engineering exponential growth through strategic digital marketing and premium brand positioning.</p>
+                </div>
+                <div class="founder-image-wrapper fade-in" style="transition-delay: 0.2s;">
+                    <!-- The user's uploaded image -->
+                    <img src="founder-image.jpg.png" alt="Ankit Meena - Founder of Markethifyx" id="founderImage">
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder Story & Company Intro -->
+        <section class="founder-content-section">
+            <div class="container">
+                <div class="founder-story">
+                    
+                    <!-- Introduction -->
+                    <div class="fade-in">
+                        <div class="badge" style="margin-bottom: 1.5rem;">Introduction</div>
+                        <h2 class="section-title" style="font-size: 2.5rem; text-align: left; margin-bottom: 1.5rem;">
+                            Hello, my name is <span class="gradient-text">Ankit Meena</span>,
+                        </h2>
+                        <p class="story-text">
+                            and I am the founder of Markethifyx. I started this agency with a vision to help businesses grow online through modern digital marketing strategies.
+                        </p>
+                        <p class="story-text">
+                            My goal is to provide powerful marketing solutions that help brands increase their visibility, leads, and sales in the digital world.
+                        </p>
+                    </div>
+                    
+                    <!-- Company Story -->
+                    <div class="fade-in" style="margin-top: 4rem;">
+                        <h3 style="font-size: 2rem; margin-bottom: 1.5rem; font-family: var(--font-heading);">Our Company Story</h3>
+                        <p class="story-text">
+                            <strong>Markethifyx</strong> is a digital marketing agency focused on helping startups, local businesses, and growing brands achieve success online.
+                        </p>
+                        <p class="story-text">
+                            We offer services like SEO, social media marketing, paid advertising, website development, branding, and content strategy. Our mission is to deliver measurable results and build long-term client success by combining creative excellence with rigorous data analysis.
+                        </p>
+                    </div>
+
+                    <!-- Vision Box -->
+                    <div class="vision-box glass-panel fade-in" style="margin-top: 5rem;">
+                        <i data-lucide="compass" class="vision-icon"></i>
+                        <h3>"Our mission is to empower businesses with creative marketing and innovative digital solutions."</h3>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container fade-in">
+                <h2>Ready to build something great?</h2>
+                <div class="cta-buttons">
+                    <a href="index.html#contact" class="btn-primary">Work With Us <i data-lucide="arrow-right"></i></a>
+                    <a href="index.html#contact" class="btn-glass">Contact Markethifyx</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><defs><linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#06b6d4" /><stop offset="100%" stop-color="#3b82f6" /></linearGradient></defs><path d="M12 2L2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        Markethifyx<span class="logo-dot">.</span>
+                    </a>
+                    <p>Premium digital marketing engineered for sustainable business growth.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#work">Why Us</a></li>
+                        <li><a href="index.html#about">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-and-conditions.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-socials">
+                    <a href="#"><svg xmlns="http://www.svg.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+                    <a href="https://www.instagram.com/markethifyx.in?igsh=dzgweXdvZmNrNWp0" target="_blank"><svg xmlns="http://www.svg.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+                    <a href="https://youtube.com/@ankit.creation-k2u?si=rMOtlxPS2ZZDmCUE" target="_blank"><svg xmlns="http://www.svg.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-youtube"><path d="M2.5 7.1c0 0 0-1.5 1.1-2.6C4.8 3.4 6 3.4 6.7 3.3 10.1 3 12 3 12 3s1.9 0 5.3.3c.7.1 1.9.1 3.1 1.2 1.1 1.1 1.1 2.6 1.1 2.6s.3 2.1.3 4.3v1.2c0 2.2-.3 4.3-.3 4.3s0 1.5-1.1 2.6c-1.2 1.1-2.6 1.1-3.3 1.2-1.9.2-5.1.3-5.1.3s-1.9 0-5.3-.3c-.7-.1-1.9-.1-3.1-1.2-1.1-1.1-1.1-2.6-1.1-2.6S2.2 13 2.2 10.8V9.6c0-2.2.3-4.3.3-4.3z"/><path d="M9.7 15l6.5-3.8-6.5-3.8v7.6z"/></svg></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Markethifyx. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/916350155967" class="floating-wa" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
